@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>John Marruffo — Portfolio</title>
+    <meta name="description" content="Portfolio of John Marruffo — React Native (Expo) + Firebase, automation, and e-commerce ops." />
+    <style>
+      :root{
+        --bg:#0b0f17; --card:#111827; --muted:#9ca3af; --text:#e5e7eb;
+        --accent:#60a5fa; --line:#1f2937;
+      }
+      *{box-sizing:border-box}
+      body{
+        margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+        background: radial-gradient(900px 600px at 10% -10%, rgba(96,165,250,.25), transparent 60%),
+                    radial-gradient(900px 600px at 110% 10%, rgba(167,139,250,.18), transparent 60%),
+                    var(--bg);
+        color:var(--text);
+      }
+      a{color:inherit; text-decoration:none}
+      a:hover{color:var(--accent)}
+      .wrap{max-width:980px; margin:0 auto; padding:28px 18px 70px}
+      header{display:flex; align-items:center; justify-content:space-between; gap:14px; margin-bottom:28px}
+      .brand{display:flex; align-items:center; gap:12px}
+      .avatar{
+        width:44px; height:44px; border-radius:12px; background:linear-gradient(135deg, rgba(96,165,250,.9), rgba(167,139,250,.9));
+        box-shadow:0 10px 30px rgba(0,0,0,.35);
+      }
+      nav{display:flex; gap:14px; flex-wrap:wrap; justify-content:flex-end}
+      .pill{
+        padding:8px 12px; border:1px solid var(--line); border-radius:999px; color:var(--muted);
+        background:rgba(17,24,39,.55);
+      }
+      .pill:hover{border-color:rgba(96,165,250,.7); color:var(--text)}
+      .hero{
+        border:1px solid var(--line); background:rgba(17,24,39,.55);
+        border-radius:18px; padding:22px; margin:18px 0 22px;
+        box-shadow:0 20px 60px rgba(0,0,0,.35);
+      }
+      h1{margin:0 0 10px; font-size:32px; letter-spacing:-.02em}
+      .sub{color:var(--muted); line-height:1.55; margin:0 0 14px; max-width:70ch}
+      .cta{display:flex; gap:10px; flex-wrap:wrap}
+      .btn{
+        display:inline-flex; align-items:center; gap:8px; padding:10px 14px; border-radius:12px;
+        border:1px solid var(--line); background:rgba(17,24,39,.7);
+      }
+      .btn.primary{
+        border-color:rgba(96,165,250,.7);
+        background:linear-gradient(180deg, rgba(96,165,250,.25), rgba(17,24,39,.7));
+      }
+      section{margin-top:26px}
+      .title{display:flex; align-items:end; justify-content:space-between; gap:12px; margin:0 0 12px}
+      h2{margin:0; font-size:18px; color:#f3f4f6}
+      .hint{margin:0; color:var(--muted); font-size:14px}
+      .grid{
+        display:grid; gap:12px;
+        grid-template-columns:repeat(12,1fr);
+      }
+      .card{
+        grid-column:span 6;
+        border:1px solid var(--line); background:rgba(17,24,39,.55);
+        border-radius:16px; padding:16px;
+      }
+      .card h3{margin:0 0 6px; font-size:16px}
+      .card p{margin:0 0 10px; color:var(--muted); line-height:1.5}
+      .tags{display:flex; gap:8px; flex-wrap:wrap; margin:0 0 12px}
+      .tag{
+        font-size:12px; color:var(--muted);
+        padding:6px 10px; border:1px solid var(--line); border-radius:999px;
+        background:rgba(11,15,23,.35);
+      }
+      .links{display:flex; gap:12px; flex-wrap:wrap}
+      .links a{color:#cbd5e1}
+      .links a:hover{color:var(--accent)}
+      .two-col{
+        display:grid; gap:12px;
+        grid-template-columns:repeat(12,1fr);
+      }
+      .box{
+        grid-column:span 6;
+        border:1px solid var(--line); background:rgba(17,24,39,.55);
+        border-radius:16px; padding:16px;
+      }
+      ul{margin:0; padding-left:18px; color:var(--muted); line-height:1.6}
+      footer{
+        margin-top:34px; padding-top:18px; border-top:1px solid var(--line);
+        color:var(--muted); font-size:13px;
+      }
+      @media (max-width:820px){
+        .card,.box{grid-column:span 12}
+        header{flex-direction:column; align-items:flex-start}
+        nav{justify-content:flex-start}
+        h1{font-size:28px}
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <div class="brand">
+          <div class="avatar" aria-hidden="true"></div>
+          <div>
+            <div style="font-weight:700">John Marruffo</div>
+            <div style="color:var(--muted); font-size:14px">React Native (Expo) • Firebase • Automation • E-commerce Ops</div>
+          </div>
+        </div>
+        <nav>
+          <a class="pill" href="#projects">Projects</a>
+          <a class="pill" href="#skills">Skills</a>
+          <a class="pill" href="#about">About</a>
+          <a class="pill" href="#contact">Contact</a>
+        </nav>
+      </header>
+
+      <div class="hero">
+        <h1>I build practical apps and automations.</h1>
+        <p class="sub">
+          I focus on clean UX, reliable data flows, and shipping fast. Recently: Expo + Firebase mobile apps,
+          workflow scripts, and systems that help small businesses operate smoothly.
+        </p>
+        <div class="cta">
+          <a class="btn primary" href="https://github.com/YOUR_USERNAME" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/YOUR_LINKEDIN" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a class="btn" href="#contact">Email me</a>
+        </div>
+      </div>
+
+      <section id="projects">
+        <div class="title">
+          <h2>Featured projects</h2>
+          <p class="hint">Pin 3–6 that match the job you want.</p>
+        </div>
+
+        <div class="grid">
+          <article class="card">
+            <h3>Tanda Savings App</h3>
+            <p>Group savings app concept built with Expo + Firebase (auth, real-time updates, member tracking).</p>
+            <div class="tags">
+              <span class="tag">React Native</span><span class="tag">Expo</span><span class="tag">Firebase</span>
+            </div>
+            <div class="links">
+              <a href="https://github.com/YOUR_USERNAME/tanda-app" target="_blank" rel="noreferrer">Repo →</a>
+              <a href="#" target="_blank" rel="noreferrer">Demo (optional) →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>Marching Band Scoring App</h3>
+            <p>Scoring workflows inspired by UIL/BOA systems with real-time leaderboard and penalty handling.</p>
+            <div class="tags">
+              <span class="tag">React Native</span><span class="tag">Expo</span><span class="tag">Realtime DB</span>
+            </div>
+            <div class="links">
+              <a href="https://github.com/YOUR_USERNAME/bandfan" target="_blank" rel="noreferrer">Repo →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>Automation Scripts</h3>
+            <p>CLI scripts that speed up repetitive admin tasks (project setup, repo hygiene, releases).</p>
+            <div class="tags">
+              <span class="tag">Scripting</span><span class="tag">Git</span><span class="tag">Workflow</span>
+            </div>
+            <div class="links">
+              <a href="https://github.com/YOUR_USERNAME/automation-scripts" target="_blank" rel="noreferrer">Repo →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>City Skate Project (E-commerce)</h3>
+            <p>Brand ops + experimentation: SEO updates, email capture, fulfillment workflows, and growth tests.</p>
+            <div class="tags">
+              <span class="tag">E-commerce</span><span class="tag">SEO</span><span class="tag">Email</span>
+            </div>
+            <div class="links">
+              <a href="https://YOUR_STORE_URL" target="_blank" rel="noreferrer">Site →</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills">
+        <div class="title">
+          <h2>Skills</h2>
+          <p class="hint">Keep it short and believable.</p>
+        </div>
+
+        <div class="two-col">
+          <div class="box">
+            <h3 style="margin:0 0 10px">Development</h3>
+            <ul>
+              <li>React Native, Expo, React, TypeScript</li>
+              <li>Firebase (Auth, Firestore/Realtime DB), Node basics</li>
+              <li>APIs, Git/GitHub, deployment basics</li>
+            </ul>
+          </div>
+          <div class="box">
+            <h3 style="margin:0 0 10px">Ops / Marketing</h3>
+            <ul>
+              <li>E-commerce workflows, fulfillment + inventory thinking</li>
+              <li>SEO hygiene (meta, alt text), email capture funnels</li>
+              <li>Process cleanup and automation mindset</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="about">
+        <div class="title">
+          <h2>About</h2>
+          <p class="hint">2–4 lines max.</p>
+        </div>
+        <div class="box" style="grid-column:span 12">
+          <p style="margin:0; color:var(--muted); line-height:1.6">
+            I like building tools that save time, reduce chaos, and feel good to use.
+            I’m especially interested in mobile apps, automation, and systems that support small business operations.
+          </p>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="title">
+          <h2>Contact</h2>
+          <p class="hint">Make it easy to reach you.</p>
+        </div>
+        <div class="box" style="grid-column:span 12">
+          <p style="margin:0 0 10px; color:var(--muted)">
+            Email: <a href="mailto:YOUR_EMAIL">YOUR_EMAIL</a>
+          </p>
+          <p style="margin:0; color:var(--muted)">
+            Or DM me on <a href="https://www.linkedin.com/in/YOUR_LINKEDIN" target="_blank" rel="noreferrer">LinkedIn</a>.
+          </p>
+        </div>
+      </section>
+
+      <footer>
+        © <span id="y"></span> John Marruffo • Built with simple HTML/CSS • Hosted free
+      </footer>
+    </div>
+
+    <script>
+      document.getElementById("y").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
